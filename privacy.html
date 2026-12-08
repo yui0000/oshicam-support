@@ -3,33 +3,45 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - 推し活カメラ</title>
+  <script>
+    // 端末の言語が日本語でなければ、その言語のページへ移る(URL に lang= がある時は移らない)
+    (function () {
+      if (/[?&]lang=/.test(location.search)) return;
+      var l = ((navigator.languages && navigator.languages[0]) || navigator.language || '').toLowerCase();
+      if (!l || /^ja(-|$)/.test(l)) return;
+      var s = /^ko(-|$)/.test(l) ? 'ko' : /^zh(-|$)/.test(l) ? 'zh-Hant' : 'en';
+      location.replace('privacy-' + s + '.html' + location.hash);
+    })();
+  </script>
+  <title>プライバシーポリシー - 推しカメ</title>
   <style>
     body { font-family: -apple-system, sans-serif; max-width: 680px; margin: 40px auto; padding: 0 24px; color: #333; line-height: 1.7; }
     h1 { font-size: 24px; }
     h2 { font-size: 18px; margin-top: 32px; }
+    .lang { font-size: 14px; color: #666; }
   </style>
 </head>
 <body>
-  <h1>Privacy Policy</h1>
-  <p>Last updated: October 15, 2026</p>
+  <p class="lang">日本語 ・ <a href="privacy-en.html">English</a> ・ <a href="privacy-ko.html">한국어</a> ・ <a href="privacy-zh-Hant.html">繁體中文</a></p>
+  <h1>プライバシーポリシー</h1>
+  <p>最終更新日: 2026年12月8日</p>
 
-  <h2>Information We Collect</h2>
-  <p>推し活カメラ (Oshikatsu Camera) does not collect any personal information. The app does not use analytics, advertising, or tracking, and no data is transmitted to any external server.</p>
+  <h2>収集する情報</h2>
+  <p>推しカメ(ホーム画面のアプリ名は「推し活カメラ」)は、個人情報を収集しません。アクセス解析・広告・トラッキングは使っておらず、外部のサーバーにデータを送ることはありません。</p>
 
-  <h2>Camera and Photo Library</h2>
-  <p>The app uses your device's camera to show a live preview with its filter and to take photos. It requests photo library access only to save the photos you take. Location information is not recorded in your photos.</p>
+  <h2>カメラと写真</h2>
+  <p>カメラは、フィルターをかけたプレビューを表示し、写真を撮るために使います。写真へのアクセスは、撮った写真を写真アプリに保存するためだけに求めます。撮った写真に位置情報は記録しません。</p>
 
-  <h2>Photos Stored in the App</h2>
-  <p>To let you readjust the filter strength later, the app keeps your most recent 100 photos in its own storage on your device. Older photos are deleted automatically. These photos are excluded from iCloud backup, are never uploaded or shared with third parties, and are removed when you delete the app.</p>
+  <h2>アプリ内に保存する写真</h2>
+  <p>あとからフィルターの強さを調整できるよう、直近100枚の写真を、端末の中のアプリ専用の保存場所に残します。それより古い写真は自動で削除されます。これらの写真は iCloud のバックアップに含まれず、アップロードや第三者への提供は行いません。アプリを削除すると消えます。</p>
 
-  <h2>Settings</h2>
-  <p>Your settings, such as your chosen color and focus positions, are stored only on your device.</p>
+  <h2>設定</h2>
+  <p>推し色・ピント位置・オリジナルボタンの名前などの設定は、端末の中にだけ保存します。</p>
 
-  <h2>Third-Party Services</h2>
-  <p>The app uses Apple's StoreKit for in-app purchases. Apple's privacy policy applies to any purchase transactions.</p>
+  <h2>外部のサービス</h2>
+  <p>アプリ内課金とコードの引き換えに、Apple の StoreKit を使います。購入の取引には、Apple のプライバシーポリシーが適用されます。</p>
 
-  <h2>Contact</h2>
-  <p>If you have any questions, please contact us at: <a href="mailto:yu.yu.app.suport+oshicam@outlook.jp">yu.yu.app.suport+oshicam@outlook.jp</a></p>
+  <h2>お問い合わせ</h2>
+  <p>ご不明な点は、以下のメールアドレスまでご連絡ください: <a href="mailto:yu.yu.app.suport+oshicam@outlook.jp">yu.yu.app.suport+oshicam@outlook.jp</a></p>
 </body>
 </html>
